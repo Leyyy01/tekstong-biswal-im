@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tekstong Biswal: Lunsaran sa Pagbasa</title>
+    <title>Ibong Adarna: Lunsaran sa Pagbasa</title>
     <style>
-        /* Glassmorphism Background Style */
+        /* Mahiwagang Tema ng Ibong Adarna (Gold, Orange, Deep Blue) */
         body {
             margin: 0;
             padding: 0;
@@ -13,18 +13,17 @@
             justify-content: center;
             align-items: center;
             min-height: 100vh;
-            /* Maaari mong palitan ang kulay ng gradient sa ibaba */
-            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            background: linear-gradient(135deg, #1A2980 0%, #26D0CE 100%);
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
         .glass-container {
-            background: rgba(255, 255, 255, 0.35);
-            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
             border-radius: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.4);
             padding: 40px;
             display: flex;
             flex-direction: column;
@@ -32,55 +31,77 @@
         }
 
         h1 {
-            color: #2c3e50;
+            color: #FFD700;
             text-align: center;
             margin-bottom: 30px;
-            text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            font-size: 2.5em;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            color: #fff;
+            margin-top: -20px;
+            margin-bottom: 30px;
+            font-style: italic;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
         }
 
         /* Book Styles */
         .book-container {
             width: 800px;
-            height: 500px;
+            height: 550px;
             background-color: #fff;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
         }
 
         .page {
-            background-color: #fdfaf6;
-            border: solid 1px #e8e8e8;
+            background-color: #fffdf2; /* Medyo madilaw na papel */
+            border: solid 1px #d4c5b0;
             padding: 30px;
             box-sizing: border-box;
             overflow: hidden;
             display: flex;
             flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .page.-cover {
+            background: linear-gradient(to bottom, #b30000, #ff6600);
+            color: #FFD700;
+            border: none;
             justify-content: center;
             align-items: center;
             text-align: center;
         }
 
-        .page.-cover {
-            background-color: #2c3e50;
-            color: white;
-            border: none;
+        .page-text {
+            font-size: 15px;
+            color: #333;
+            line-height: 1.5;
+            text-align: justify;
         }
 
-        .page-text {
-            font-size: 16px;
-            color: #333;
-            line-height: 1.6;
+        .competency {
+            background-color: #e8f4f8;
+            border-left: 4px solid #26D0CE;
+            padding: 10px;
+            font-size: 13px;
+            color: #025955;
+            margin-bottom: 15px;
+            font-weight: bold;
         }
 
         /* Lalagyan ng mga Tekstong Biswal (Images) */
         .visual-placeholder {
             width: 100%;
-            height: 250px;
-            background-color: #e2e8f0;
+            height: 220px;
+            background-color: #f1f5f9;
             border-radius: 8px;
             display: flex;
             justify-content: center;
             align-items: center;
-            margin-bottom: 20px;
+            margin-bottom: 15px;
             color: #64748b;
             font-style: italic;
             border: 2px dashed #cbd5e1;
@@ -90,39 +111,49 @@
 <body>
 
 <div class="glass-container">
-    <h1>Mga Tekstong Biswal para sa JHS</h1>
+    <h1>KORIDONG IBONG ADARNA</h1>
+    <div class="subtitle">Baitang 7 - Ikaapat na Markahan</div>
     
     <div id="flipbook" class="book-container">
         
         <div class="page -cover">
-            <h2>Tekstong Biswal</h2>
-            <p>Lunsaran sa Paglinang sa Kasanayan sa Pagbasa</p>
+            <h2 style="font-size: 2em; margin-bottom: 10px;">Ibong Adarna</h2>
+            <p style="color: #fff;">Mga Tekstong Biswal Bilang Lunsaran sa Paglinang sa Kasanayan sa Pagbasa</p>
         </div>
         
         <div class="page">
-            <div class="visual-placeholder">
-                [Ilagay ang Larawan / Infographic Dito]
+            <div class="competency">
+                Kasanayang Pampagkatuto: Nasusuri ang kaligirang pangkasaysayan ng akda (Korido) gamit ang mga grapikong representasyon.
             </div>
-            <p class="page-text">Ito ang unang halimbawa ng tekstong biswal. Gamitin ito upang masuri ang pag-unawa ng mga mag-aaral sa mga detalye ng larawan.</p>
+            <div class="visual-placeholder">
+                [Ilagay ang Infographic ng Kaligirang Pangkasaysayan Dito]
+            </div>
+            <p class="page-text"><strong>Panuto sa Pagbasa:</strong> Suriin ang infographic sa itaas. Tukuyin kung kailan at paano nakarating sa Pilipinas ang anyo ng panitikang korido. Ano ang pangunahing layunin nito noong panahon ng mga Espanyol?</p>
         </div>
         
         <div class="page">
-            <div class="visual-placeholder">
-                [Ilagay ang Komiks Dito]
+            <div class="competency">
+                Kasanayang Pampagkatuto: Nailalarawan ang mga tauhan at ang kanilang mga naging motibo batay sa kanilang mga kilos at diyalogo.
             </div>
-            <p class="page-text">Ang mga komiks at grapikong nobela ay mabisang paraan upang mas maengganyo ang mga mag-aaral na suriin ang diyalogo at konteksto.</p>
+            <div class="visual-placeholder">
+                [Ilagay ang Character Map/Web Dito]
+            </div>
+            <p class="page-text"><strong>Panuto sa Pagbasa:</strong> Pag-aralan ang Character Map nina Don Pedro, Don Diego, at Don Juan. Gamit ang visual na ito, paano mo mapag-iiba ang pagkatao ng tatlong prinsipe ng Berbanya?</p>
         </div>
 
         <div class="page">
-            <div class="visual-placeholder">
-                [Ilagay ang Patalastas Dito]
+            <div class="competency">
+                Kasanayang Pampagkatuto: Naisasalaysay ang pagkakasunod-sunod ng mga mahahalagang pangyayari sa akda.
             </div>
-            <p class="page-text">Pagsusuri ng mga nakatagong mensahe at layunin sa likod ng mga simpleng patalastas.</p>
+            <div class="visual-placeholder">
+                [Ilagay ang Komiks Strip ng Panghuli sa Adarna Dito]
+            </div>
+            <p class="page-text"><strong>Panuto sa Pagbasa:</strong> Basahin ang komiks na naglalarawan sa paghuli ni Don Juan sa Ibong Adarna. Pansinin ang mga detalye sa bawat frame at isalaysay muli ang proseso ng paghuli nito.</p>
         </div>
 
         <div class="page -cover">
-            <h2>Wakas</h2>
-            <p>Mag-swipe o mag-click pabalik sa gilid ng pahina upang magbasa muli.</p>
+            <h2>Pagtatapos ng Kabanata</h2>
+            <p style="color: #fff;">Mag-swipe pabalik upang muling suriin ang mga tekstong biswal.</p>
         </div>
 
     </div>
@@ -133,10 +164,10 @@
 <script>
     document.addEventListener('DOMContentLoaded', function() {
         const pageFlip = new St.PageFlip(document.getElementById('flipbook'), {
-            width: 400, // Katumbas ng kalahati ng container width (800px) dahil dalawang pahina ang nakabukas
-            height: 500,
-            showCover: true, // Ipinapakita ang cover bilang isang pahina lang
-            usePortrait: false, // Pinipilit na laging dalawang pahina ang nakabukas (landscape)
+            width: 400,
+            height: 550,
+            showCover: true,
+            usePortrait: false,
             maxShadowOpacity: 0.5
         });
 
